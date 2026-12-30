@@ -1,0 +1,14 @@
+# Install the PyTorch build for your GPU first: https://pytorch.org/get-started/locally/
+cellpose==4.3
+huggingface_hub>=0.25
+numpy>=1.26
+opencv-python-headless>=4.9
+pillow>=10.0
+tifffile>=2024.1
+imagecodecs>=2024.1
+fastremap>=1.14
+pycocotools>=2.0.7
+orjson>=3.9
+scipy>=1.11
+matplotlib>=3.8
+wandb>=0.18
